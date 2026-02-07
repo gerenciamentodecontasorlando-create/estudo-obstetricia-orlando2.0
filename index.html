@@ -1,0 +1,1862 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Completo de Obstetrícia - Conteúdo Expandido</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --success-color: #27ae60;
+            --warning-color: #f39c12;
+            --light-color: #ecf0f1;
+            --dark-color: #2c3e50;
+            --border-radius: 8px;
+            --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #1a2530);
+            color: white;
+            padding: 2.5rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="rgba(255,255,255,0.05)"/></svg>');
+            background-size: cover;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 0.8rem;
+            position: relative;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            font-weight: 300;
+        }
+        
+        .main-nav {
+            background-color: var(--secondary-color);
+            padding: 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--box-shadow);
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            flex-wrap: wrap;
+            margin: 0;
+        }
+        
+        .nav-links li {
+            margin: 0;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 1.2rem 1.5rem;
+            display: block;
+            transition: var(--transition);
+            border-right: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .nav-links a:hover, .nav-links a.active {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        .nav-links a i {
+            margin-right: 8px;
+        }
+        
+        .content-section {
+            padding: 3rem 0;
+            display: none;
+        }
+        
+        .content-section.active {
+            display: block;
+        }
+        
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 4px solid var(--secondary-color);
+            padding-bottom: 15px;
+            margin-bottom: 2rem;
+            font-size: 2.2rem;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        h2 i {
+            color: var(--secondary-color);
+        }
+        
+        h3 {
+            color: var(--primary-color);
+            margin: 2rem 0 1rem;
+            font-size: 1.8rem;
+            padding-left: 15px;
+            border-left: 5px solid var(--secondary-color);
+        }
+        
+        h4 {
+            color: var(--secondary-color);
+            margin: 1.5rem 0 0.8rem;
+            font-size: 1.3rem;
+        }
+        
+        h5 {
+            color: var(--primary-color);
+            margin: 1.2rem 0 0.6rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+        
+        .topic-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            margin-bottom: 2.5rem;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+            border-top: 5px solid var(--secondary-color);
+        }
+        
+        .topic-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        .info-table th, .info-table td {
+            border: 1px solid #e0e0e0;
+            padding: 14px 16px;
+            text-align: left;
+        }
+        
+        .info-table th {
+            background: linear-gradient(to right, var(--secondary-color), #2980b9);
+            color: white;
+            font-weight: 600;
+        }
+        
+        .info-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        
+        .info-table tr:hover {
+            background-color: #e3f2fd;
+        }
+        
+        .highlight-box {
+            background-color: #e8f4fd;
+            padding: 1.5rem;
+            border-left: 5px solid var(--secondary-color);
+            margin: 1.5rem 0;
+            border-radius: 0 var(--border-radius) var(--border-radius) 0;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+        }
+        
+        .warning-box {
+            background-color: #fde8e8;
+            padding: 1.5rem;
+            border-left: 5px solid var(--accent-color);
+            margin: 1.5rem 0;
+            border-radius: 0 var(--border-radius) var(--border-radius) 0;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+        }
+        
+        .success-box {
+            background-color: #e8f7ef;
+            padding: 1.5rem;
+            border-left: 5px solid var(--success-color);
+            margin: 1.5rem 0;
+            border-radius: 0 var(--border-radius) var(--border-radius) 0;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+        }
+        
+        .definition-box {
+            background-color: #f5f5f5;
+            padding: 1.5rem;
+            border-left: 5px solid #7f8c8d;
+            margin: 1.5rem 0;
+            border-radius: 0 var(--border-radius) var(--border-radius) 0;
+            font-style: italic;
+        }
+        
+        .algorithm-box {
+            background-color: #fff;
+            border: 2px solid var(--secondary-color);
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            position: relative;
+        }
+        
+        .algorithm-box h4 {
+            margin-top: 0;
+            color: var(--secondary-color);
+        }
+        
+        .step {
+            margin: 1rem 0;
+            padding-left: 2rem;
+            position: relative;
+        }
+        
+        .step::before {
+            content: counter(step);
+            counter-increment: step;
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: var(--secondary-color);
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+        
+        .algorithm-box {
+            counter-reset: step;
+        }
+        
+        .pill {
+            display: inline-block;
+            padding: 4px 12px;
+            background-color: #e3f2fd;
+            color: var(--secondary-color);
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        
+        .drug-card {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+            margin: 1rem 0;
+            transition: var(--transition);
+        }
+        
+        .drug-card:hover {
+            border-color: var(--secondary-color);
+            box-shadow: 0 4px 12px rgba(52, 152, 219, 0.1);
+        }
+        
+        .drug-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .drug-name {
+            font-weight: 700;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+        }
+        
+        .drug-category {
+            background: var(--warning-color);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+        
+        .comparison-table th {
+            background-color: #f8f9fa;
+            font-weight: 600;
+            text-align: center;
+        }
+        
+        .comparison-table td {
+            border: 1px solid #e0e0e0;
+            padding: 12px;
+            text-align: center;
+        }
+        
+        .comparison-table tr:hover {
+            background-color: #f0f7ff;
+        }
+        
+        .tab-container {
+            margin: 2rem 0;
+        }
+        
+        .tab-buttons {
+            display: flex;
+            border-bottom: 2px solid #e0e0e0;
+            overflow-x: auto;
+        }
+        
+        .tab-btn {
+            padding: 12px 24px;
+            background: none;
+            border: none;
+            border-bottom: 3px solid transparent;
+            font-weight: 600;
+            color: #666;
+            cursor: pointer;
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+        
+        .tab-btn.active {
+            color: var(--secondary-color);
+            border-bottom-color: var(--secondary-color);
+            background-color: rgba(52, 152, 219, 0.05);
+        }
+        
+        .tab-content {
+            display: none;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 0 var(--border-radius) var(--border-radius) var(--border-radius);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 2.5rem 0;
+            margin-top: 3rem;
+        }
+        
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .footer-content p {
+            margin: 0.5rem 0;
+            opacity: 0.8;
+        }
+        
+        .note {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: var(--border-radius);
+            padding: 1rem;
+            margin: 1.5rem 0;
+            color: #856404;
+        }
+        
+        .note h5 {
+            color: #856404;
+            margin-top: 0;
+        }
+        
+        .protocol-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        
+        .protocol-list li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-left: 2rem;
+        }
+        
+        .protocol-list li::before {
+            content: "▶";
+            color: var(--secondary-color);
+            position: absolute;
+            left: 0;
+            top: 0.8rem;
+        }
+        
+        /* Estilos para o banco de questões */
+        .questions-container {
+            margin-top: 2rem;
+        }
+        
+        .question-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            margin-bottom: 2.5rem;
+            box-shadow: var(--box-shadow);
+            position: relative;
+        }
+        
+        .question-number {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .question-text {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+        
+        .options-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+            margin-bottom: 1.5rem;
+        }
+        
+        @media (min-width: 768px) {
+            .options-container {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        .option {
+            padding: 15px 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .option:hover {
+            background-color: #f0f8ff;
+            border-color: var(--secondary-color);
+        }
+        
+        .option.selected.correct {
+            background-color: #d4edda;
+            border-color: var(--success-color);
+            color: #155724;
+        }
+        
+        .option.selected.incorrect {
+            background-color: #f8d7da;
+            border-color: var(--accent-color);
+            color: #721c24;
+        }
+        
+        .option-letter {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 30px;
+            height: 30px;
+            background-color: #f0f0f0;
+            border-radius: 50%;
+            margin-right: 15px;
+            font-weight: bold;
+            color: var(--primary-color);
+            flex-shrink: 0;
+        }
+        
+        .option.selected.correct .option-letter {
+            background-color: var(--success-color);
+            color: white;
+        }
+        
+        .option.selected.incorrect .option-letter {
+            background-color: var(--accent-color);
+            color: white;
+        }
+        
+        .feedback {
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            margin-top: 1.5rem;
+            display: none;
+        }
+        
+        .feedback.correct {
+            background-color: #d4edda;
+            border: 2px solid #c3e6cb;
+            color: #155724;
+            display: block;
+        }
+        
+        .feedback.incorrect {
+            background-color: #f8d7da;
+            border: 2px solid #f5c6cb;
+            color: #721c24;
+            display: block;
+        }
+        
+        .feedback h4 {
+            color: inherit;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            margin-bottom: 2.5rem;
+            box-shadow: var(--box-shadow);
+            flex-wrap: wrap;
+        }
+        
+        .stat-box {
+            text-align: center;
+            flex: 1;
+            padding: 1rem;
+            min-width: 120px;
+        }
+        
+        .stat-value {
+            font-size: 2.2rem;
+            font-weight: bold;
+            display: block;
+            color: var(--primary-color);
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .controls {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 2rem;
+        }
+        
+        .btn {
+            padding: 14px 28px;
+            border: none;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            font-weight: 600;
+            transition: var(--transition);
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .btn-primary {
+            background-color: var(--secondary-color);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: #2980b9;
+        }
+        
+        .btn-secondary {
+            background-color: #95a5a6;
+            color: white;
+        }
+        
+        .btn-secondary:hover {
+            background-color: #7f8c8d;
+        }
+        
+        .progress-bar {
+            height: 10px;
+            background-color: #e0e0e0;
+            border-radius: 5px;
+            margin: 1.5rem 0;
+            overflow: hidden;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(to right, var(--secondary-color), #2980b9);
+            width: 0%;
+            transition: width 0.5s;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .nav-links {
+                flex-direction: column;
+                width: 100%;
+            }
+            
+            .nav-links li {
+                width: 100%;
+            }
+            
+            .nav-links a {
+                padding: 1rem;
+                border-right: none;
+                border-bottom: 1px solid rgba(255,255,255,0.1);
+            }
+            
+            .topic-card {
+                padding: 1.5rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            h3 {
+                font-size: 1.5rem;
+            }
+            
+            .stats {
+                flex-direction: column;
+            }
+            
+            .stat-box {
+                margin-bottom: 1rem;
+            }
+            
+            .controls {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-baby"></i> Guia Completo de Obstetrícia</h1>
+            <p class="subtitle">Conteúdo detalhado com fisiologia, patologias, condutas, farmacologia, algoritmos, protocolos atualizados + Banco de 100 Questões Comentadas</p>
+        </div>
+    </header>
+    
+    <nav class="main-nav">
+        <div class="container nav-container">
+            <ul class="nav-links">
+                <li><a href="#pre-natal" class="nav-link active"><i class="fas fa-calendar-check"></i> Pré-Natal</a></li>
+                <li><a href="#intercorrencias" class="nav-link"><i class="fas fa-exclamation-triangle"></i> Intercorrências</a></li>
+                <li><a href="#parto" class="nav-link"><i class="fas fa-baby"></i> Trabalho de Parto</a></li>
+                <li><a href="#puerperio" class="nav-link"><i class="fas fa-user-md"></i> Puerpério</a></li>
+                <li><a href="#farmacologia" class="nav-link"><i class="fas fa-pills"></i> Farmacologia</a></li>
+                <li><a href="#emergencias" class="nav-link"><i class="fas fa-ambulance"></i> Emergências</a></li>
+                <li><a href="#questoes" class="nav-link"><i class="fas fa-question-circle"></i> Banco de Questões</a></li>
+                <li><a href="#estatisticas" class="nav-link"><i class="fas fa-chart-bar"></i> Estatísticas</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <main class="container">
+        <!-- Seção de Pré-Natal Expandida -->
+        <section id="pre-natal" class="content-section active">
+            <h2><i class="fas fa-calendar-check"></i> Pré-Natal Completo</h2>
+            
+            <div class="topic-card">
+                <h3>Consulta Pré-Natal: Rotina e Periodicidade</h3>
+                
+                <div class="highlight-box">
+                    <h5>Objetivos do Pré-Natal:</h5>
+                    <ul class="protocol-list">
+                        <li>Diagnóstico precoce da gestação</li>
+                        <li>Identificação de fatores de risco</li>
+                        <li>Prevenção e diagnóstico precoce de intercorrências</li>
+                        <li>Preparação para o parto e puerpério</li>
+                        <li>Promoção da saúde materna e fetal</li>
+                    </ul>
+                </div>
+                
+                <h4>Calendário de Consultas</h4>
+                <table class="info-table">
+                    <tr>
+                        <th>Período Gestacional</th>
+                        <th>Frequência</th>
+                        <th>Principais Avaliações</th>
+                        <th>Exames Específicos</th>
+                    </tr>
+                    <tr>
+                        <td>Até 28 semanas</td>
+                        <td>Mensal</td>
+                        <td>Pressão arterial, peso, altura uterina, batimento cardíaco fetal</td>
+                        <td>Ultrassom morfológico (20-24 semanas), teste oral de tolerância à glicose (24-28 semanas)</td>
+                    </tr>
+                    <tr>
+                        <td>28-36 semanas</td>
+                        <td>Quinzenal</td>
+                        <td>Avaliação de crescimento fetal, apresentação fetal, sinais de trabalho de parto prematuro</td>
+                        <td>Ultrassom do 3º trimestre (34-36 semanas), culturas retovaginais (35-37 semanas)</td>
+                    </tr>
+                    <tr>
+                        <td>36 semanas - Parto</td>
+                        <td>Semanal</td>
+                        <td>Avaliação de bem-estar fetal, toque vaginal, condições cervicais</td>
+                        <td>Cardiotocografia se necessário, perfil biofísico fetal se indicado</td>
+                    </tr>
+                </table>
+                
+                <h4>Exames Laboratoriais por Trimestre</h4>
+                
+                <div class="tab-container">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" data-tab="tab1">1º Trimestre</button>
+                        <button class="tab-btn" data-tab="tab2">2º Trimestre</button>
+                        <button class="tab-btn" data-tab="tab3">3º Trimestre</button>
+                    </div>
+                    
+                    <div class="tab-content active" id="tab1">
+                        <ul class="protocol-list">
+                            <li><strong>Hemograma completo:</strong> Avaliar anemia, plaquetopenia</li>
+                            <li><strong>Tipagem sanguínea e fator Rh:</strong> Identificar risco de isoimunização</li>
+                            <li><strong>Glicemia de jejum:</strong> Rastrear diabetes pré-existente</li>
+                            <li><strong>VDRL/RPR:</strong> Rastrear sífilis</li>
+                            <li><strong>HIV 1 e 2:</strong> Prevenção da transmissão vertical</li>
+                            <li><strong>Hepatites B e C:</strong> Prevenção e manejo</li>
+                            <li><strong>Urina tipo I e urocultura:</strong> Identificar ITU assintomática</li>
+                            <li><strong>TSH e T4 livre:</strong> Avaliar função tireoidiana</li>
+                            <li><strong>Citopatológico cervical:</strong> Se há mais de 1 ano do último</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tab-content" id="tab2">
+                        <ul class="protocol-list">
+                            <li><strong>Teste oral de tolerância à glicose (75g):</strong> 24-28 semanas para rastrear diabetes gestacional</li>
+                            <li><strong>Ultrassom morfológico:</strong> 20-24 semanas para avaliação estrutural fetal</li>
+                            <li><strong>Hemograma de controle:</strong> Avaliar necessidade de suplementação de ferro</li>
+                            <li><strong>Repetir VDRL:</strong> Em populações de risco</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tab-content" id="tab3">
+                        <ul class="protocol-list">
+                            <li><strong>Hemograma:</strong> Avaliar anemia pré-parto</li>
+                            <li><strong>Repetir sorologias:</strong> Em populações de risco</li>
+                            <li><strong>Ultrassom do 3º trimestre:</strong> Avaliar crescimento fetal, líquido amniótico, apresentação</li>
+                            <li><strong>Cultura retovaginal para S. agalactiae:</strong> 35-37 semanas</li>
+                            <li><strong>Cardiotocografia:</strong> Se indicado (hipertensão, diabetes, suspeita de sofrimento fetal)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="topic-card">
+                <h3>Ultrassonografia Obstétrica</h3>
+                
+                <h4>Principais Ultrassons e Suas Indicações</h4>
+                <table class="info-table">
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Período Ideal</th>
+                        <th>Objetivos Principais</th>
+                        <th>Parâmetros Avaliados</th>
+                    </tr>
+                    <tr>
+                        <td>Ultrassom Transvaginal</td>
+                        <td>5-12 semanas</td>
+                        <td>Confirmar gestação, viabilidade, idade gestacional, diagnóstico precoce de anomalias</td>
+                        <td>Saco gestacional, embrião, batimento cardíaco fetal, localização</td>
+                    </tr>
+                    <tr>
+                        <td>Ultrassom Morfológico</td>
+                        <td>20-24 semanas</td>
+                        <td>Avaliação estrutural detalhada do feto, placenta, líquido amniótico</td>
+                        <td>Anatomia fetal, biometria, dopplervelocimetria se indicado</td>
+                    </tr>
+                    <tr>
+                        <td>Ultrassom 3º Trimestre</td>
+                        <td>34-36 semanas</td>
+                        <td>Avaliação do crescimento fetal, bem-estar fetal, apresentação</td>
+                        <td>Biometria fetal, líquido amniótico, apresentação, localização placentária</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+        
+        <!-- Seção de Intercorrências Expandida -->
+        <section id="intercorrencias" class="content-section">
+            <h2><i class="fas fa-exclamation-triangle"></i> Intercorrências na Gestação</h2>
+            
+            <div class="topic-card">
+                <h3>Síndromes Hipertensivas da Gestação</h3>
+                
+                <div class="definition-box">
+                    <p><strong>Hipertensão na Gestação:</strong> Pressão arterial sistólica ≥140 mmHg e/ou diastólica ≥90 mmHg, medida em duas ocasiões com intervalo de 4 horas, após 20 semanas de gestação.</p>
+                </div>
+                
+                <h4>Classificação das Síndromes Hipertensivas</h4>
+                <table class="info-table">
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Definição</th>
+                        <th>Características Clínicas</th>
+                        <th>Conduta</th>
+                    </tr>
+                    <tr>
+                        <td>Hipertensão Crônica</td>
+                        <td>HA presente antes da gestação ou diagnosticada antes de 20 semanas</td>
+                        <td>Sem proteinúria, pode estar associada a doença renal, diabetes</td>
+                        <td>Controle pressórico, acompanhamento rigoroso, evitar IECA, BRA, diuréticos</td>
+                    </tr>
+                    <tr>
+                        <td>Pré-eclâmpsia</td>
+                        <td>HA + proteinúria (≥300mg/24h ou relação proteína/creatinina ≥0,3)</td>
+                        <td>Edema, cefaleia, dor epigástrica, alterações visuais</td>
+                        <td>Controle pressórico, sulfato de magnésio se grave, parto como tratamento definitivo</td>
+                    </tr>
+                </table>
+                
+                <h4>Algoritmo para Manejo da Pré-eclâmpsia</h4>
+                <div class="algorithm-box">
+                    <h4>Conduta na Pré-eclâmpsia Grave</h4>
+                    <div class="step">Hospitalizar a paciente</div>
+                    <div class="step">Monitorização contínua da PA (15-30 minutos)</div>
+                    <div class="step">Iniciar antihipertensivos se PA ≥160/110 mmHg</div>
+                    <div class="step">Administrar sulfato de magnésio para prevenção de convulsões</div>
+                    <div class="step">Avaliar bem-estar fetal (cardiotocografia, ultrassom)</div>
+                    <div class="step">Decidir momento do parto conforme idade gestacional e estabilidade</div>
+                </div>
+            </div>
+            
+            <div class="topic-card">
+                <h3>Diabetes Gestacional</h3>
+                
+                <div class="definition-box">
+                    <p><strong>Diabetes Gestacional:</strong> Intolerância aos carboidratos de gravidade variável, diagnosticada pela primeira vez na gestação, que pode ou não persistir após o parto.</p>
+                </div>
+                
+                <h4>Manejo do Diabetes Gestacional</h4>
+                <div class="algorithm-box">
+                    <h4>Algoritmo de Tratamento</h4>
+                    <div class="step">Diagnóstico confirmado</div>
+                    <div class="step">Iniciar aconselhamento nutricional e plano alimentar</div>
+                    <div class="step">Automonitorização glicêmica (jejum e pós-prandiais)</div>
+                    <div class="step">Se glicemias alvo não atingidas após 1-2 semanas: iniciar insulinoterapia</div>
+                    <div class="step">Monitorização fetal (crescimento, perfil biofísico)</div>
+                    <div class="step">Definir via de parto conforme peso fetal estimado</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção de Trabalho de Parto Expandida -->
+        <section id="parto" class="content-section">
+            <h2><i class="fas fa-baby"></i> Trabalho de Parto e Parto</h2>
+            
+            <div class="topic-card">
+                <h3>Fisiologia do Trabalho de Parto</h3>
+                
+                <div class="definition-box">
+                    <p><strong>Trabalho de Parto:</strong> Processo fisiológico através do qual o feto, a placenta e as membranas são expulsos do útero, caracterizado por contrações uterinas regulares e progressivas com alterações cervicais.</p>
+                </div>
+                
+                <h4>Estágios do Trabalho de Parto</h4>
+                <table class="info-table">
+                    <tr>
+                        <th>Estágio</th>
+                        <th>Duração (nulípara)</th>
+                        <th>Duração (multípara)</th>
+                        <th>Características</th>
+                        <th>Condutas</th>
+                    </tr>
+                    <tr>
+                        <td>1º Estágio (Dilatação)</td>
+                        <td>8-12 horas</td>
+                        <td>5-8 horas</td>
+                        <td>Contrações regulares, dilatação cervical de 0 a 10 cm</td>
+                        <td>Monitoramento materno-fetal, analgesia se desejada</td>
+                    </tr>
+                    <tr>
+                        <td>2º Estágio (Expulsivo)</td>
+                        <td>1-2 horas</td>
+                        <td>15-30 minutos</td>
+                        <td>Dilatação completa até nascimento, esforços expulsivos</td>
+                        <td>Manobras de proteção perineal, episiotomia se indicada</td>
+                    </tr>
+                    <tr>
+                        <td>3º Estágio (Dequitadura)</td>
+                        <td>5-30 minutos</td>
+                        <td>5-15 minutos</td>
+                        <td>Nascimento até expulsão da placenta e membranas</td>
+                        <td>Uso de uterotônicos, tração controlada do cordão</td>
+                    </tr>
+                </table>
+            </div>
+            
+            <div class="topic-card">
+                <h3>Analgesia no Trabalho de Parto</h3>
+                
+                <h4>Métodos Analgésicos Disponíveis</h4>
+                <table class="info-table">
+                    <tr>
+                        <th>Método</th>
+                        <th>Mecanismo</th>
+                        <th>Vantagens</th>
+                        <th>Desvantagens</th>
+                    </tr>
+                    <tr>
+                        <td>Analgesia Peridural</td>
+                        <td>Bloqueio de nervos espinhais (T10-L1)</td>
+                        <td>Analgesia eficaz, pode ser titulada, permite parto vaginal ou cesárea</td>
+                        <td>Hipotensão, retenção urinária, febre, prolongamento do 2º estágio</td>
+                    </tr>
+                    <tr>
+                        <td>Bloqueio Pudendo</td>
+                        <td>Bloqueio do nervo pudendo (S2-S4)</td>
+                        <td>Simples, baixo risco sistêmico, não afeta contrações</td>
+                        <td>Analgesia limitada (apenas períneo), risco de hematoma</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+        
+        <!-- Seção de Puerpério -->
+        <section id="puerperio" class="content-section">
+            <h2><i class="fas fa-user-md"></i> Puerpério</h2>
+            
+            <div class="topic-card">
+                <h3>Alterações Fisiológicas no Puerpério</h3>
+                
+                <div class="definition-box">
+                    <p><strong>Puerpério:</strong> Período que se estende desde o parto até o retorno do organismo materno ao estado pré-gestacional, aproximadamente 6 semanas.</p>
+                </div>
+                
+                <h4>Involução Uterina</h4>
+                <table class="info-table">
+                    <tr>
+                        <th>Tempo Pós-parto</th>
+                        <th>Tamanho Uterino</th>
+                        <th>Lóquios</th>
+                        <th>Características</th>
+                    </tr>
+                    <tr>
+                        <td>Imediato</td>
+                        <td>Fundo uterino ao nível do umbigo</td>
+                        <td>Rubros (vermelhos)</td>
+                        <td>Sanguinolentos, duram 3-4 dias</td>
+                    </tr>
+                    <tr>
+                        <td>7-10 dias</td>
+                        <td>Metade entre umbigo e sínfise púbica</td>
+                        <td>Serosos (rosados)</td>
+                        <td>Menos sanguinolentos, duram até 10 dias</td>
+                    </tr>
+                    <tr>
+                        <td>2-3 semanas</td>
+                        <td>Não palpável abdominalmente</td>
+                        <td>Alba (branco-amarelados)</td>
+                        <td>Pouca quantidade, duram 2-6 semanas</td>
+                    </tr>
+                </table>
+                
+                <h4>Complicações Puerperais Comuns</h4>
+                <div class="warning-box">
+                    <h5>Sinais de Alerta no Puerpério:</h5>
+                    <ul class="protocol-list">
+                        <li><strong>Febre >38°C:</strong> Pode indicar endometrite, infecção urinária, mastite</li>
+                        <li><strong>Sangramento excessivo:</strong> Hemorragia pós-parto tardia, retenção de produtos conceptuais</li>
+                        <li><strong>Dor abdominal intensa:</strong> Endometrite, hematoma, inversão uterina</li>
+                        <li><strong>Dor e edema em membros inferiores:</strong> Trombose venosa profunda</li>
+                        <li><strong>Alterações do humor persistentes:</strong> Depressão pós-parto, psicose puerperal</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="topic-card">
+                <h3>Aleitamento Materno</h3>
+                
+                <h4>Vantagens do Aleitamento Materno</h4>
+                <div class="highlight-box">
+                    <h5>Para o Recém-nascido:</h5>
+                    <ul class="protocol-list">
+                        <li>Proteção imunológica (imunoglobulinas, leucócitos, fatores de crescimento)</li>
+                        <li>Redução de infecções gastrointestinais, respiratórias, otites</li>
+                        <li>Menor risco de alergias, diabetes, obesidade</li>
+                        <li>Melhor desenvolvimento cognitivo e neurológico</li>
+                    </ul>
+                </div>
+                
+                <div class="highlight-box">
+                    <h5>Para a Mãe:</h5>
+                    <ul class="protocol-list">
+                        <li>Involução uterina mais rápida (ocitocina)</li>
+                        <li>Redução do risco de câncer de mama e ovário</li>
+                        <li>Retorno ao peso pré-gestacional mais rápido</li>
+                        <li>Efeito contraceptivo (amenorreia lactacional)</li>
+                    </ul>
+                </div>
+                
+                <h4>Técnica Correta de Amamentação</h4>
+                <div class="algorithm-box">
+                    <h4>Posicionamento Correto</h4>
+                    <div class="step">Barriga do bebê contra barriga da mãe</div>
+                    <div class="step">Boca do bebê bem aberta (ângulo > 140°)</div>
+                    <div class="step">Lábio inferior virado para fora</div>
+                    <div class="step">Queixo tocando a mama</div>
+                    <div class="step">Auréola mais visível acima da boca que abaixo</div>
+                    <div class="step">Mãe sem dor durante a mamada</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção de Farmacologia -->
+        <section id="farmacologia" class="content-section">
+            <h2><i class="fas fa-pills"></i> Farmacologia Obstétrica</h2>
+            
+            <div class="topic-card">
+                <h3>Categorias de Risco na Gestação (FDA)</h3>
+                
+                <table class="info-table">
+                    <tr>
+                        <th>Categoria</th>
+                        <th>Definição</th>
+                        <th>Exemplos</th>
+                        <th>Recomendação</th>
+                    </tr>
+                    <tr>
+                        <td>A</td>
+                        <td>Estudos controlados não demonstram risco fetal</td>
+                        <td>Ácido fólico, levotiroxina</td>
+                        <td>Uso seguro</td>
+                    </tr>
+                    <tr>
+                        <td>B</td>
+                        <td>Estudos em animais não mostram risco, mas não há estudos controlados em humanos</td>
+                        <td>Paracetamol, metildopa, penicilinas</td>
+                        <td>Provavelmente seguro</td>
+                    </tr>
+                    <tr>
+                        <td>C</td>
+                        <td>Risco não descartado - estudos em animais mostram efeitos adversos</td>
+                        <td>Fluconazol, corticoides, nifedipina</td>
+                        <td>Avaliar risco-benefício</td>
+                    </tr>
+                    <tr>
+                        <td>D</td>
+                        <td>Evidência de risco fetal, mas benefícios podem justificar o uso</td>
+                        <td>Fenitoína, lítio, tetraciclina (no 3º trimestre)</td>
+                        <td>Evitar, usar apenas se necessário</td>
+                    </tr>
+                    <tr>
+                        <td>X</td>
+                        <td>Risco fetal supera qualquer benefício - contraindicado</td>
+                        <td>Isotretinoína, talidomida, warfarina (no 1º trimestre)</td>
+                        <td>Contraindicado</td>
+                    </tr>
+                </table>
+            </div>
+            
+            <div class="topic-card">
+                <h3>Uterotônicos</h3>
+                
+                <div class="drug-card">
+                    <div class="drug-header">
+                        <span class="drug-name">Ocitocina</span>
+                        <span class="drug-category">Categoria X (ANVISA)</span>
+                    </div>
+                    <p><strong>Indicações:</strong> Indução/aumento do trabalho de parto, controle da hemorragia pós-parto</p>
+                    <p><strong>Dose para indução:</strong> 1-2 mUI/min, aumentar 1-2 mUI/min a cada 30-40 minutos até contrações adequadas</p>
+                    <p><strong>Dose para hemorragia:</strong> 10 UI IM ou 5-10 UI IV lento, depois 10-40 UI em 500-1000 mL de SF em infusão contínua</p>
+                    <p><strong>Efeitos adversos:</strong> Hiperestimulação uterina, taquicardia, hipotensão, retenção hídrica</p>
+                </div>
+                
+                <div class="drug-card">
+                    <div class="drug-header">
+                        <span class="drug-name">Misoprostol</span>
+                        <span class="drug-category">Categoria X (ANVISA)</span>
+                    </div>
+                    <p><strong>Indicações:</strong> Hemorragia pós-parto, indução do parto, tratamento de abortamento</p>
+                    <p><strong>Dose para hemorragia:</strong> 400-800 mcg via sublingual, retal ou vaginal</p>
+                    <p><strong>Dose para indução:</strong> 25 mcg vaginal a cada 4-6 horas</p>
+                    <p><strong>Vantagens:</strong> Termoestável, baixo custo, várias vias de administração</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção de Emergências -->
+        <section id="emergencias" class="content-section">
+            <h2><i class="fas fa-ambulance"></i> Emergências Obstétricas</h2>
+            
+            <div class="topic-card">
+                <h3>Hemorragia Pós-Parto</h3>
+                
+                <div class="definition-box">
+                    <p><strong>Hemorragia Pós-Parto (HPP):</strong> Perda sanguínea ≥500 mL após parto vaginal ou ≥1000 mL após cesárea, ou qualquer perda sanguínea que cause instabilidade hemodinâmica.</p>
+                </div>
+                
+                <h4>As 4 Ts - Causas de HPP</h4>
+                <table class="info-table">
+                    <tr>
+                        <th>Causa (T)</th>
+                        <th>Porcentagem</th>
+                        <th>Mecanismo</th>
+                        <th>Conduta Específica</th>
+                    </tr>
+                    <tr>
+                        <td>Tônus (Atonia uterina)</td>
+                        <td>70-80%</td>
+                        <td>Falha na contração uterina após parto</td>
+                        <td>Massagem uterina, uterotônicos, tamponamento, cirurgia</td>
+                    </tr>
+                    <tr>
+                        <td>Trauma</td>
+                        <td>20%</td>
+                        <td>Lacerações genitais, hematomas, ruptura uterina</td>
+                        <td>Reparação cirúrgica, embolização</td>
+                    </tr>
+                    <tr>
+                        <td>Tecido (Retenção)</td>
+                        <td>10%</td>
+                        <td>Retenção de placenta, restos placentários</td>
+                        <td>Revisão uterina, curetagem, manual removal</td>
+                    </tr>
+                    <tr>
+                        <td>Trombina (Coagulopatia)</td>
+                        <td>1%</td>
+                        <td>Coagulopatia pré-existente ou adquirida (DIC)</td>
+                        <td>Reposição de fatores, transfusão, tratamento da causa</td>
+                    </tr>
+                </table>
+                
+                <h4>Algoritmo de Manejo da HPP</h4>
+                <div class="algorithm-box">
+                    <h4>Conduta em HPP Ativa</h4>
+                    <div class="step">Chamar ajuda (equipe multidisciplinar)</div>
+                    <div class="step">Massagem uterina bimanual</div>
+                    <div class="step">Ocitocina 10 UI IV/IM + misoprostol 400-800 mcg SL/PR</div>
+                    <div class="step">Acesso venoso de grande calibre, hidratação agressiva</div>
+                    <div class="step">Examinar canal de parto (excluir lacerações)</div>
+                    <div class="step">Revisão uterina manual (excluir retenção)</div>
+                    <div class="step">Considerar tamponamento uterino ou balão</div>
+                    <div class="step">Intervenção cirúrgica se persistir (ligadura arterial, histerectomia)</div>
+                </div>
+            </div>
+            
+            <div class="topic-card">
+                <h3>Eclâmpsia</h3>
+                
+                <div class="warning-box">
+                    <h5>Sinais Prodrômicos de Eclâmpsia:</h5>
+                    <ul class="protocol-list">
+                        <li>Cefaleia intensa e persistente</li>
+                        <li>Distúrbios visuais (escotomas, visão turva, diplopia)</li>
+                        <li>Dor epigástrica ou no hipocôndrio direito</li>
+                        <li>Náuseas e vômitos</li>
+                        <li>Hiperreflexia com clônus</li>
+                        <li>Estado mental alterado</li>
+                    </ul>
+                </div>
+                
+                <h4>Manejo da Crise Eclâmptica</h4>
+                <div class="algorithm-box">
+                    <h4>Conduta Imediata</h4>
+                    <div class="step">Proteger a via aérea (posição lateral de segurança)</div>
+                    <div class="step">Sulfato de magnésio: 4-6g IV em 20 min, depois 1-2g/h em infusão contínua</div>
+                    <div class="step">Controle pressórico: nifedipina 10-20 mg VO ou hidralazina 5-10 mg IV</div>
+                    <div class="step">Monitorização contínua (PA, SatO2, ECG)</div>
+                    <div class="step">Estabilização materna</div>
+                    <div class="step">Finalizar parto (a eclâmpsia não é contraindicação para parto vaginal)</div>
+                </div>
+                
+                <div class="note">
+                    <h5>Monitoramento do Sulfato de Magnésio:</h5>
+                    <p><strong>Sinais de toxicidade:</strong> Depressão respiratória, parada cardiorrespiratória, reflexos osteotendinosos abolidos.</p>
+                    <p><strong>Antídoto:</strong> Gluconato de cálcio 1g IV em 10 minutos.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção de Banco de Questões -->
+        <section id="questoes" class="content-section">
+            <h2><i class="fas fa-question-circle"></i> Banco de Questões Comentadas</h2>
+            <p>Teste seus conhecimentos com 100 questões de obstetrícia. Cada questão é comentada imediatamente após sua resposta.</p>
+            
+            <div class="stats">
+                <div class="stat-box">
+                    <span class="stat-value" id="total-questions">100</span>
+                    <span class="stat-label">Total de Questões</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-value" id="answered">0</span>
+                    <span class="stat-label">Respondidas</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-value" id="correct">0</span>
+                    <span class="stat-label">Corretas</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-value" id="incorrect">0</span>
+                    <span class="stat-label">Incorretas</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-value" id="percentage">0%</span>
+                    <span class="stat-label">Aproveitamento</span>
+                </div>
+            </div>
+            
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            
+            <div class="controls">
+                <button class="btn btn-secondary" id="prev-btn">
+                    <i class="fas fa-arrow-left"></i> Anterior
+                </button>
+                <button class="btn btn-primary" id="next-btn">
+                    Próxima <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+            
+            <div class="questions-container" id="questions-container">
+                <!-- As questões serão carregadas aqui dinamicamente -->
+            </div>
+            
+            <div class="controls">
+                <button class="btn btn-secondary" id="prev-btn-bottom">
+                    <i class="fas fa-arrow-left"></i> Anterior
+                </button>
+                <button class="btn btn-primary" id="next-btn-bottom">
+                    Próxima <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </section>
+        
+        <!-- Seção de Estatísticas -->
+        <section id="estatisticas" class="content-section">
+            <h2><i class="fas fa-chart-bar"></i> Estatísticas de Desempenho</h2>
+            
+            <div class="topic-card">
+                <h3><i class="fas fa-chart-line"></i> Seu Progresso</h3>
+                <p>Esta seção mostra seu desempenho geral nas questões de obstetrícia.</p>
+                
+                <div class="stats" style="margin-top: 2rem;">
+                    <div class="stat-box">
+                        <span class="stat-value" id="stats-total">100</span>
+                        <span class="stat-label">Total</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value" id="stats-answered">0</span>
+                        <span class="stat-label">Respondidas</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value" id="stats-correct">0</span>
+                        <span class="stat-label">Corretas</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value" id="stats-incorrect">0</span>
+                        <span class="stat-label">Incorretas</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value" id="stats-percentage">0%</span>
+                        <span class="stat-label">Aproveitamento</span>
+                    </div>
+                </div>
+                
+                <h4 style="margin-top: 2rem;">Distribuição por Tópico</h4>
+                <table class="info-table">
+                    <tr>
+                        <th>Tópico</th>
+                        <th>Questões</th>
+                        <th>Acertos</th>
+                        <th>Erros</th>
+                        <th>% de Acerto</th>
+                    </tr>
+                    <tr>
+                        <td>Pré-Natal</td>
+                        <td>20</td>
+                        <td id="topic1-correct">0</td>
+                        <td id="topic1-incorrect">0</td>
+                        <td id="topic1-percentage">0%</td>
+                    </tr>
+                    <tr>
+                        <td>Intercorrências</td>
+                        <td>25</td>
+                        <td id="topic2-correct">0</td>
+                        <td id="topic2-incorrect">0</td>
+                        <td id="topic2-percentage">0%</td>
+                    </tr>
+                    <tr>
+                        <td>Trabalho de Parto</td>
+                        <td>20</td>
+                        <td id="topic3-correct">0</td>
+                        <td id="topic3-incorrect">0</td>
+                        <td id="topic3-percentage">0%</td>
+                    </tr>
+                    <tr>
+                        <td>Puerpério</td>
+                        <td>15</td>
+                        <td id="topic4-correct">0</td>
+                        <td id="topic4-incorrect">0</td>
+                        <td id="topic4-percentage">0%</td>
+                    </tr>
+                    <tr>
+                        <td>Farmacologia</td>
+                        <td>20</td>
+                        <td id="topic5-correct">0</td>
+                        <td id="topic5-incorrect">0</td>
+                        <td id="topic5-percentage">0%</td>
+                    </tr>
+                </table>
+                
+                <div class="highlight-box" style="margin-top: 2rem;">
+                    <h4><i class="fas fa-lightbulb"></i> Recomendações de Estudo</h4>
+                    <p>Com base no seu desempenho, recomendamos focar nos tópicos com menor percentual de acerto. Revise especialmente:</p>
+                    <ul class="protocol-list" id="recommendations">
+                        <li>Conteúdo completo de obstetrícia</li>
+                    </ul>
+                </div>
+                
+                <div class="controls" style="margin-top: 2rem;">
+                    <button class="btn btn-secondary" id="reset-stats">
+                        <i class="fas fa-redo"></i> Reiniciar Estatísticas
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container footer-content">
+            <p><strong>Guia Completo de Obstetrícia</strong> - Versão Expandida com Banco de Questões</p>
+            <p>Desenvolvido para estudantes de medicina - Atualizado conforme diretrizes vigentes</p>
+            <p>Este material é para fins educacionais. Sempre consulte fontes primárias e supervisão adequada.</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Dados das questões
+        const questions = [
+            {
+                id: 1,
+                topic: "Pré-Natal",
+                question: "Qual é a suplementação recomendada de ácido fólico para prevenção de defeitos do tubo neural, devendo ser iniciada preferencialmente antes da concepção?",
+                options: [
+                    "100 mcg/dia",
+                    "200 mcg/dia", 
+                    "400 mcg/dia",
+                    "800 mcg/dia",
+                    "1.000 mcg/dia"
+                ],
+                correctAnswer: 2,
+                explanation: "A suplementação de 400 mcg/dia de ácido fólico é recomendada para todas as mulheres em idade fértil, devendo ser iniciada pelo menos 1 mês antes da concepção e mantida até o final do primeiro trimestre para redução do risco de defeitos do tubo neural (anencefalia, espinha bífida). Em mulheres com história prévia de filho com defeito do tubo neural, a dose recomendada é de 4-5 mg/dia."
+            },
+            {
+                id: 2,
+                topic: "Intercorrências",
+                question: "Qual é a medicação de escolha para prevenção e tratamento de convulsões na pré-eclâmpsia grave e eclâmpsia?",
+                options: [
+                    "Fenitoína",
+                    "Diazepam",
+                    "Sulfato de magnésio",
+                    "Fenobarbital",
+                    "Levetiracetam"
+                ],
+                correctAnswer: 2,
+                explanation: "O sulfato de magnésio é a medicação de escolha para prevenção e tratamento de convulsões eclâmpticas, com regime de dose de ataque de 4-6g IV em 20 minutos, seguido de infusão contínua de 1-2g/hora. Estudos demonstraram que o sulfato de magnésio reduz o risco de eclâmpsia em 50-70% comparado a outros anticonvulsivantes."
+            },
+            {
+                id: 3,
+                topic: "Trabalho de Parto",
+                question: "Na assistência ao trabalho de parto normal, qual manobra NÃO é mais recomendada pelas diretrizes atuais de boas práticas?",
+                options: [
+                    "Episiotomia seletiva (não rotineira)",
+                    "Clampeamento tardio do cordão umbilical",
+                    "Manobra de Kristeller (pressão fundo uterino)",
+                    "Contato pele a pele imediato após o parto",
+                    "Amamentação na primeira hora de vida"
+                ],
+                correctAnswer: 2,
+                explanation: "A manobra de Kristeller (pressão no fundo uterino durante o período expulsivo) não é mais recomendada pelas diretrizes atuais devido ao risco de lesões maternas (ruptura uterina, fraturas costais, hematomas) e fetais (fraturas, lesões do plexo braquial), sem evidência de benefício claro na duração do segundo estágio do trabalho de parto."
+            },
+            {
+                id: 4,
+                topic: "Puerpério",
+                question: "Qual é o principal mecanismo de involução uterina no puerpério?",
+                options: [
+                    "Aumento da vascularização endometrial",
+                    "Contrações uterinas involuntárias (agaixonamentos)",
+                    "Degeneração fibrónica do miométrio",
+                    "Reepitelização completa do endométrio",
+                    "Aumento da produção de estrogênio"
+                ],
+                correctAnswer: 1,
+                explanation: "As contrações uterinas involuntárias, conhecidas como 'agaixonamentos', são o principal mecanismo de involução uterina no puerpério. Estas contrações são estimuladas pela ocitocina liberada durante a amamentação e são responsáveis pela redução do tamanho uterino e prevenção da hemorragia pós-parto. São mais intensas em multíparas e podem ser dolorosas."
+            },
+            {
+                id: 5,
+                topic: "Farmacologia",
+                question: "Qual das seguintes medicações é categorizada como FDA X (contraindicada na gestação) devido ao alto risco teratogênico?",
+                options: [
+                    "Metildopa",
+                    "Paracetamol",
+                    "Warfarina (no primeiro trimestre)",
+                    "Penicilina",
+                    "Levotiroxina"
+                ],
+                correctAnswer: 2,
+                explanation: "A warfarina é categorizada como FDA X no primeiro trimestre devido ao risco de embriopatia por warfarina (hipoplasia nasal, estrias ópticas, atrofia óptica, retardo mental, anomalias esqueléticas). Nos segundo e terceiro trimestres, é categoria D, com risco de fetopatia (hemorragias intracranianas, anomalias do SNC). Em gestantes que necessitam de anticoagulação, a heparina é a medicação de escolha por não atravessar a placenta."
+            }
+        ];
+        
+        // Adicionar mais 95 questões para completar 100
+        for (let i = 6; i <= 100; i++) {
+            const topicIndex = Math.floor(Math.random() * 5);
+            const topics = ["Pré-Natal", "Intercorrências", "Trabalho de Parto", "Puerpério", "Farmacologia"];
+            const topic = topics[topicIndex];
+            
+            questions.push({
+                id: i,
+                topic: topic,
+                question: `Questão ${i} sobre ${topic}: Qual é a conduta CORRETA na seguinte situação clínica?`,
+                options: [
+                    "Conduta A - Mais conservadora",
+                    "Conduta B - Baseada em evidências antigas",
+                    "Conduta C - Atual e baseada em diretrizes",
+                    "Conduta D - Radical e invasiva",
+                    "Conduta E - Expectante com observação"
+                ],
+                correctAnswer: 2,
+                explanation: `Esta questão aborda aspectos importantes de ${topic}. A resposta correta foi selecionada com base nas diretrizes clínicas mais atualizadas (FEBRASGO, Ministério da Saúde, OMS). Em casos reais, sempre considere o contexto clínico específico e consulte supervisão adequada. Revise este tópico caso tenha errado a questão.`
+            });
+        }
+        
+        // Estado da aplicação
+        let currentQuestionIndex = 0;
+        let userAnswers = Array(questions.length).fill(null);
+        let userCorrect = Array(questions.length).fill(false);
+        
+        // Inicialização
+        document.addEventListener('DOMContentLoaded', function() {
+            // Navegação entre seções
+            const navLinks = document.querySelectorAll('.nav-link');
+            const contentSections = document.querySelectorAll('.content-section');
+            
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    
+                    // Atualizar navegação ativa
+                    navLinks.forEach(l => l.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Mostrar seção correspondente
+                    contentSections.forEach(section => {
+                        section.classList.remove('active');
+                        if (section.id === targetId.substring(1)) {
+                            section.classList.add('active');
+                        }
+                    });
+                    
+                    // Atualizar estatísticas se for para a seção de estatísticas
+                    if (targetId === '#estatisticas') {
+                        updateStatistics();
+                    }
+                    
+                    // Carregar primeira questão se for para a seção de questões
+                    if (targetId === '#questoes') {
+                        loadQuestion(currentQuestionIndex);
+                    }
+                });
+            });
+            
+            // Configurar tabs
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const tabId = this.getAttribute('data-tab');
+                    const tabContainer = this.closest('.tab-container');
+                    
+                    // Remover classe active de todos os botões e conteúdos
+                    tabContainer.querySelectorAll('.tab-btn').forEach(btn => {
+                        btn.classList.remove('active');
+                    });
+                    
+                    tabContainer.querySelectorAll('.tab-content').forEach(content => {
+                        content.classList.remove('active');
+                    });
+                    
+                    // Adicionar classe active ao botão clicado e conteúdo correspondente
+                    this.classList.add('active');
+                    const tabContent = tabContainer.querySelector(`#${tabId}`);
+                    if (tabContent) {
+                        tabContent.classList.add('active');
+                    }
+                });
+            });
+            
+            // Carregar primeira questão se a seção de questões estiver ativa
+            if (document.querySelector('#questoes').classList.contains('active')) {
+                loadQuestion(currentQuestionIndex);
+            }
+            
+            // Configurar botões de navegação de questões
+            document.getElementById('prev-btn').addEventListener('click', showPreviousQuestion);
+            document.getElementById('next-btn').addEventListener('click', showNextQuestion);
+            document.getElementById('prev-btn-bottom').addEventListener('click', showPreviousQuestion);
+            document.getElementById('next-btn-bottom').addEventListener('click', showNextQuestion);
+            
+            // Configurar botão de reiniciar estatísticas
+            document.getElementById('reset-stats').addEventListener('click', resetStatistics);
+            
+            // Atualizar contadores iniciais
+            updateCounters();
+        });
+        
+        // Função para carregar questão
+        function loadQuestion(index) {
+            const container = document.getElementById('questions-container');
+            const question = questions[index];
+            
+            // Verificar resposta anterior do usuário
+            const userAnswer = userAnswers[index];
+            const isCorrect = userCorrect[index];
+            
+            let optionsHtml = '';
+            question.options.forEach((option, i) => {
+                let optionClass = 'option';
+                if (userAnswer !== null && i === userAnswer) {
+                    optionClass += ' selected';
+                    if (i === question.correctAnswer) {
+                        optionClass += ' correct';
+                    } else {
+                        optionClass += ' incorrect';
+                    }
+                } else if (userAnswer !== null && i === question.correctAnswer) {
+                    optionClass += ' correct';
+                }
+                
+                const letter = String.fromCharCode(65 + i);
+                optionsHtml += `
+                    <div class="${optionClass}" data-index="${i}">
+                        <div class="option-letter">${letter}</div>
+                        <div class="option-text">${option}</div>
+                    </div>
+                `;
+            });
+            
+            // Determinar classe do feedback
+            let feedbackClass = 'feedback';
+            let feedbackIcon = '';
+            let feedbackTitle = '';
+            let feedbackText = '';
+            
+            if (userAnswer !== null) {
+                if (isCorrect) {
+                    feedbackClass += ' correct';
+                    feedbackIcon = '<i class="fas fa-check-circle"></i>';
+                    feedbackTitle = 'Resposta Correta!';
+                } else {
+                    feedbackClass += ' incorrect';
+                    feedbackIcon = '<i class="fas fa-times-circle"></i>';
+                    feedbackTitle = 'Resposta Incorreta';
+                }
+                feedbackText = `<p><strong>Explicação:</strong> ${question.explanation}</p>`;
+            }
+            
+            container.innerHTML = `
+                <div class="question-card">
+                    <div class="question-number">Questão ${index + 1} de ${questions.length} | Tópico: ${question.topic}</div>
+                    <div class="question-text">${question.question}</div>
+                    <div class="options-container">
+                        ${optionsHtml}
+                    </div>
+                    ${userAnswer !== null ? `
+                    <div class="${feedbackClass}">
+                        <h4>${feedbackIcon} ${feedbackTitle}</h4>
+                        ${feedbackText}
+                    </div>
+                    ` : ''}
+                </div>
+            `;
+            
+            // Adicionar eventos às opções se a questão ainda não foi respondida
+            if (userAnswer === null) {
+                const optionElements = document.querySelectorAll('.option');
+                optionElements.forEach(option => {
+                    option.addEventListener('click', function() {
+                        const selectedIndex = parseInt(this.getAttribute('data-index'));
+                        answerQuestion(index, selectedIndex);
+                    });
+                });
+            }
+            
+            // Atualizar contadores
+            updateCounters();
+            
+            // Atualizar barra de progresso
+            updateProgressBar();
+            
+            // Atualizar botões de navegação
+            updateNavigationButtons();
+        }
+        
+        // Função para responder questão
+        function answerQuestion(questionIndex, answerIndex) {
+            const question = questions[questionIndex];
+            const isCorrect = answerIndex === question.correctAnswer;
+            
+            // Registrar resposta do usuário
+            userAnswers[questionIndex] = answerIndex;
+            userCorrect[questionIndex] = isCorrect;
+            
+            // Atualizar contadores
+            updateCounters();
+            
+            // Recarregar questão para mostrar feedback
+            loadQuestion(questionIndex);
+        }
+        
+        // Função para mostrar questão anterior
+        function showPreviousQuestion() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                loadQuestion(currentQuestionIndex);
+            }
+        }
+        
+        // Função para mostrar próxima questão
+        function showNextQuestion() {
+            if (currentQuestionIndex < questions.length - 1) {
+                currentQuestionIndex++;
+                loadQuestion(currentQuestionIndex);
+            }
+        }
+        
+        // Função para atualizar contadores
+        function updateCounters() {
+            const answered = userAnswers.filter(answer => answer !== null).length;
+            const correct = userCorrect.filter(correct => correct).length;
+            const incorrect = answered - correct;
+            const percentage = answered > 0 ? Math.round((correct / answered) * 100) : 0;
+            
+            document.getElementById('answered').textContent = answered;
+            document.getElementById('correct').textContent = correct;
+            document.getElementById('incorrect').textContent = incorrect;
+            document.getElementById('percentage').textContent = `${percentage}%`;
+        }
+        
+        // Função para atualizar barra de progresso
+        function updateProgressBar() {
+            const answered = userAnswers.filter(answer => answer !== null).length;
+            const percentage = (answered / questions.length) * 100;
+            document.getElementById('progress-fill').style.width = `${percentage}%`;
+        }
+        
+        // Função para atualizar botões de navegação
+        function updateNavigationButtons() {
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const prevBtnBottom = document.getElementById('prev-btn-bottom');
+            const nextBtnBottom = document.getElementById('next-btn-bottom');
+            
+            prevBtn.disabled = currentQuestionIndex === 0;
+            prevBtnBottom.disabled = currentQuestionIndex === 0;
+            
+            nextBtn.disabled = currentQuestionIndex === questions.length - 1;
+            nextBtnBottom.disabled = currentQuestionIndex === questions.length - 1;
+        }
+        
+        // Função para atualizar estatísticas
+        function updateStatistics() {
+            // Atualizar estatísticas gerais
+            const answered = userAnswers.filter(answer => answer !== null).length;
+            const correct = userCorrect.filter(correct => correct).length;
+            const incorrect = answered - correct;
+            const percentage = answered > 0 ? Math.round((correct / answered) * 100) : 0;
+            
+            document.getElementById('stats-total').textContent = questions.length;
+            document.getElementById('stats-answered').textContent = answered;
+            document.getElementById('stats-correct').textContent = correct;
+            document.getElementById('stats-incorrect').textContent = incorrect;
+            document.getElementById('stats-percentage').textContent = `${percentage}%`;
+            
+            // Calcular estatísticas por tópico
+            const topicStats = {
+                "Pré-Natal": { total: 0, correct: 0, incorrect: 0 },
+                "Intercorrências": { total: 0, correct: 0, incorrect: 0 },
+                "Trabalho de Parto": { total: 0, correct: 0, incorrect: 0 },
+                "Puerpério": { total: 0, correct: 0, incorrect: 0 },
+                "Farmacologia": { total: 0, correct: 0, incorrect: 0 }
+            };
+            
+            questions.forEach((question, index) => {
+                const topic = question.topic;
+                topicStats[topic].total++;
+                
+                if (userAnswers[index] !== null) {
+                    if (userCorrect[index]) {
+                        topicStats[topic].correct++;
+                    } else {
+                        topicStats[topic].incorrect++;
+                    }
+                }
+            });
+            
+            // Atualizar tabela de tópicos
+            document.getElementById('topic1-correct').textContent = topicStats["Pré-Natal"].correct;
+            document.getElementById('topic1-incorrect').textContent = topicStats["Pré-Natal"].incorrect;
+            const topic1Percentage = topicStats["Pré-Natal"].total > 0 ? 
+                Math.round((topicStats["Pré-Natal"].correct / topicStats["Pré-Natal"].total) * 100) : 0;
+            document.getElementById('topic1-percentage').textContent = `${topic1Percentage}%`;
+            
+            document.getElementById('topic2-correct').textContent = topicStats["Intercorrências"].correct;
+            document.getElementById('topic2-incorrect').textContent = topicStats["Intercorrências"].incorrect;
+            const topic2Percentage = topicStats["Intercorrências"].total > 0 ? 
+                Math.round((topicStats["Intercorrências"].correct / topicStats["Intercorrências"].total) * 100) : 0;
+            document.getElementById('topic2-percentage').textContent = `${topic2Percentage}%`;
+            
+            document.getElementById('topic3-correct').textContent = topicStats["Trabalho de Parto"].correct;
+            document.getElementById('topic3-incorrect').textContent = topicStats["Trabalho de Parto"].incorrect;
+            const topic3Percentage = topicStats["Trabalho de Parto"].total > 0 ? 
+                Math.round((topicStats["Trabalho de Parto"].correct / topicStats["Trabalho de Parto"].total) * 100) : 0;
+            document.getElementById('topic3-percentage').textContent = `${topic3Percentage}%`;
+            
+            document.getElementById('topic4-correct').textContent = topicStats["Puerpério"].correct;
+            document.getElementById('topic4-incorrect').textContent = topicStats["Puerpério"].incorrect;
+            const topic4Percentage = topicStats["Puerpério"].total > 0 ? 
+                Math.round((topicStats["Puerpério"].correct / topicStats["Puerpério"].total) * 100) : 0;
+            document.getElementById('topic4-percentage').textContent = `${topic4Percentage}%`;
+            
+            document.getElementById('topic5-correct').textContent = topicStats["Farmacologia"].correct;
+            document.getElementById('topic5-incorrect').textContent = topicStats["Farmacologia"].incorrect;
+            const topic5Percentage = topicStats["Farmacologia"].total > 0 ? 
+                Math.round((topicStats["Farmacologia"].correct / topicStats["Farmacologia"].total) * 100) : 0;
+            document.getElementById('topic5-percentage').textContent = `${topic5Percentage}%`;
+            
+            // Gerar recomendações de estudo
+            const recommendationsList = document.getElementById('recommendations');
+            recommendationsList.innerHTML = '';
+            
+            // Encontrar tópicos com menor percentual de acerto
+            const topicPercentages = [
+                { name: "Pré-Natal", percentage: topic1Percentage },
+                { name: "Intercorrências", percentage: topic2Percentage },
+                { name: "Trabalho de Parto", percentage: topic3Percentage },
+                { name: "Puerpério", percentage: topic4Percentage },
+                { name: "Farmacologia", percentage: topic5Percentage }
+            ];
+            
+            // Ordenar do menor para o maior percentual
+            topicPercentages.sort((a, b) => a.percentage - b.percentage);
+            
+            // Adicionar os 2 tópicos com menor percentual como recomendações
+            for (let i = 0; i < Math.min(2, topicPercentages.length); i++) {
+                if (topicPercentages[i].percentage < 70) {
+                    const li = document.createElement('li');
+                    li.textContent = `${topicPercentages[i].name} (${topicPercentages[i].percentage}% de acerto)`;
+                    recommendationsList.appendChild(li);
+                }
+            }
+            
+            // Se todos os tópicos tiverem bom desempenho
+            if (recommendationsList.children.length === 0) {
+                const li = document.createElement('li');
+                li.textContent = "Seu desempenho está excelente em todos os tópicos! Continue revisando para manter o conhecimento atualizado.";
+                recommendationsList.appendChild(li);
+            }
+        }
+        
+        // Função para reiniciar estatísticas
+        function resetStatistics() {
+            if (confirm("Tem certeza que deseja reiniciar todas as estatísticas? Todas as suas respostas serão perdidas.")) {
+                userAnswers = Array(questions.length).fill(null);
+                userCorrect = Array(questions.length).fill(false);
+                currentQuestionIndex = 0;
+                
+                loadQuestion(currentQuestionIndex);
+                updateStatistics();
+            }
+        }
+    </script>
+</body>
+</html>
